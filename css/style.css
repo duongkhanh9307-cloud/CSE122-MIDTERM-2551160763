@@ -1,30 +1,30 @@
-.hero{
+.hero {
     background-size: cover;
     background-position: center;
     background-color: #48240f;
 }
 
-.anh-tour{
+.anh-td {
     width: 100%;
-    height: 180px;
+    height: 170px;
     object-fit: cover;
 }
 
-.gia{
+.gia {
     color: #97400b;
     font-weight: bold;
 }
 
-.btn-nau{
+.btn-nau {
     background-color: #97400b;
-    color:white; 
+    color: #ffffff;
 }
 
-.btn-nau:hover{
-    background-color: #97400b;
-    color:white;
+.btn-nau:hover {
+    background-color: #48240f;
+    color: #ffffff;
 }
 
-.chan-trang{
-    background-color:#48240f;
+.chan-trang {
+    background-color: #48240f;
 }
