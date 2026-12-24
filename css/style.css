@@ -1,0 +1,30 @@
+.hero{
+    background-size: cover;
+    background-position: center;
+    background-color: #48240f;
+}
+
+.anh-tour{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.gia{
+    color: #97400b;
+    font-weight: bold;
+}
+
+.btn-nau{
+    background-color: #97400b;
+    color:white; 
+}
+
+.btn-nau:hover{
+    background-color: #97400b;
+    color:white;
+}
+
+.chan-trang{
+    background-color:#48240f;
+}
